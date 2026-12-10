@@ -76,10 +76,6 @@
       </div>
 
       <div class="header-actions">
-        <a class="back-link" href="/pc/pc.html">
-          <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
-          <span data-ar="الدليل" data-en="Framework">الدليل</span>
-        </a>
         <button class="lang-toggle" id="langToggle" type="button" aria-label="Switch language">
           <i class="fa-solid fa-language" aria-hidden="true"></i>
           <span class="lang-label" data-ar="EN" data-en="ع">EN</span>
@@ -181,35 +177,11 @@
     </section>
 
 
-
-
-
-
-
-
-
 <!-- ============ ساريه ============ -->
 <!-- ============ CERTIFICATE VERIFICATION ============ -->
     <section class="cert-section" aria-labelledby="cert-section-title">
       <div class="container">
-        <!-- State switcher (demo only — to showcase the 3 states) -->
-        <div class="state-switcher" role="group" aria-label="Demo state switcher">
-          <span class="ss-label" data-ar="عرض الحالة (تجريبي):" data-en="View state (demo):">عرض الحالة (تجريبي):</span>
-          <div class="ss-buttons">
-            <button class="ss-btn active" data-state="valid" type="button">
-              <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
-              <span data-ar="سارية" data-en="Valid">سارية</span>
-            </button>
-            <button class="ss-btn" data-state="revoked" type="button">
-              <i class="fa-solid fa-circle-xmark" aria-hidden="true"></i>
-              <span data-ar="ملغاة" data-en="Revoked">ملغاة</span>
-            </button>
-            <button class="ss-btn" data-state="superseded" type="button">
-              <i class="fa-solid fa-arrows-rotate" aria-hidden="true"></i>
-              <span data-ar="مستبدلة" data-en="Superseded">مستبدلة</span>
-            </button>
-          </div>
-        </div>
+    
 
         <!-- Certificate card -->
         <article class="cert-card" id="certCard" data-state="valid">
@@ -245,42 +217,46 @@
           <div class="cert-fields">
             <div class="cert-field">
               <span class="cf-label" data-ar="اسم صاحب الشهادة" data-en="Certificate holder name">اسم صاحب الشهادة</span>
-              <span class="cf-value" data-ar="آية عز" data-en="Aya Ezz">آية عز</span>
+              <span class="cf-value" data-ar="[FULL NAME]" data-en="[FULL NAME]">[FULL NAME]</span>
             </div>
             <div class="cert-field">
               <span class="cf-label" data-ar="المسمى الوظيفي" data-en="Job title">المسمى الوظيفي</span>
               <span class="cf-value">
-                <span data-ar="منفذة موشن جرافيك" data-en="Motion Graphics Designer">منفذة موشن جرافيك</span>
+                <span data-ar="[JOB TITLE]" data-en="Motion Graphics Designer">[JOB TITLE]</span>
               </span>
             </div>
             <div class="cert-field">
               <span class="cf-label" data-ar="التخصص" data-en="Specialization">التخصص</span>
-              <span class="cf-value" data-ar="الموشن جرافيك والتصميم البصري" data-en="Motion Graphics & Visual Design">الموشن جرافيك والتصميم البصري</span>
+              <span class="cf-value" data-ar="[SPECIALIZATION]" data-en="Motion Graphics & Visual Design">[SPECIALIZATION]</span>
             </div>
             <div class="cert-field">
               <span class="cf-label" data-ar="اسم الشهادة" data-en="Certificate title">اسم الشهادة</span>
-              <span class="cf-value" data-ar="شهادة التميّز والتوصية المهنية" data-en="Professional Excellence & Recommendation">شهادة التميّز والتوصية المهنية</span>
+              <span class="cf-value" data-ar="[SPECIALIZATION]" data-en="[SPECIALIZATION]">[SPECIALIZATION]</span>
             </div>
             <div class="cert-field">
-              <span class="cf-label" data-ar="المسمى الإنجليزي للشهادة" data-en="Certificate title in English">المسمى الإنجليزي للشهادة</span>
-              <span class="cf-value cf-value-en-text" dir="ltr">PROFESSIONAL EXCELLENCE & RECOMMENDATION</span>
+              <span class="cf-label" data-ar="المسمى الإنجليزي للشهادة" data-en="Certificate title in ar">المسمى الإنجليزي للشهادة</span>
+              <span class="cf-value" data-ar="[SPECIALIZATION EN]" data-en="[SPECIALIZATION AR]">[SPECIALIZATION]</span>
             </div>
             <div class="cert-field">
               <span class="cf-label" data-ar="مستوى الشهادة" data-en="Certificate level">مستوى الشهادة</span>
-              <span class="cf-value"><span class="lvl-pill lvl-3-pill" data-ar="المستوى الثالث" data-en="Level 3">المستوى الثالث</span></span>
+              <span class="cf-value">
+                <span class="lvl-pill lvl-3-pill" data-ar="[LEVEL 3]" data-en="[LEVEL 3]">[LEVEL 3]</span>
+                <span class="lvl-pill lvl-2-pill" data-ar="[LEVEL 2]" data-en="[LEVEL 2]">[LEVEL 2]</span>
+                <span class="lvl-pill lvl-1-pill" data-ar="[LEVEL 1]" data-en="[LEVEL 1]">[LEVEL 1]</span>
+              </span>
             </div>
             <div class="cert-field">
               <span class="cf-label" data-ar="تاريخ الإصدار" data-en="Issue date">تاريخ الإصدار</span>
-              <span class="cf-value" data-ar="[تاريخ الإصدار]" data-en="[Issue date]">[تاريخ الإصدار]</span>
+              <span class="cf-value" data-ar="[ISSUE DATE]" data-en="[ISSUE DATE]">[ISSUE DATE]</span>
             </div>
             <div class="cert-field">
               <span class="cf-label" data-ar="فترة التعاون مع الشركة" data-en="Collaboration period">فترة التعاون مع الشركة</span>
-              <span class="cf-value" data-ar="[تاريخ البداية] – [تاريخ النهاية]" data-en="[Start date] – [End date]">[تاريخ البداية] – [تاريخ النهاية]</span>
+              <span class="cf-value" data-ar="[START DATE] – [END DATE]" data-en="[START DATE] – [END DATE]">[START DATE] – [END DATE]</span>
             </div>
             <div class="cert-field cert-field-ref">
               <span class="cf-label" data-ar="الرقم المرجعي" data-en="Reference number">الرقم المرجعي</span>
               <span class="cf-value">
-                <code class="cf-ref" dir="ltr" id="certRef">AR-PC-2026-0000</code>
+                <code class="cf-ref" dir="ltr" id="certRef">[CERTIFICATE REFERENCE NUMBER]</code>
                 <button class="copy-btn" id="copyRef" type="button" aria-label="Copy reference number">
                   <i class="fa-solid fa-copy" aria-hidden="true"></i>
                   <span data-ar="نسخ" data-en="Copy">نسخ</span>
@@ -298,7 +274,7 @@
                 <p class="cb-subtitle">PROFESSIONAL RECOMMENDATION SUMMARY</p>
               </div>
             </div>
-            <p class="cert-block-text" data-ar="أثبتت صاحبة الشهادة مستوى استثنائيًا من الالتزام والاحترافية والإبداع في تنفيذ أعمال الموشن جرافيك، وأظهرت قدرة على تحمل المسؤولية وتقديم مخرجات عالية الجودة، مع مبادرة مستمرة في تطوير الأعمال واقتراح حلول إبداعية." data-en="The certificate holder demonstrated an exceptional level of commitment, professionalism, and creativity in executing motion graphics work, showing the ability to bear responsibility and deliver high-quality outputs, with continuous initiative in developing work and proposing creative solutions.">أثبتت صاحبة الشهادة مستوى استثنائيًا من الالتزام والاحترافية والإبداع في تنفيذ أعمال الموشن جرافيك، وأظهرت قدرة على تحمل المسؤولية وتقديم مخرجات عالية الجودة، مع مبادرة مستمرة في تطوير الأعمال واقتراح حلول إبداعية.</p>
+            <p class="cert-block-text" data-ar="[PROFESSIONAL RECOMMENDATION TEXT]" data-en="[PROFESSIONAL RECOMMENDATION TEXT]">أثبتت صاحبة الشهادة مستوى استثنائيًا من الالتزام والاحترافية والإبداع في تنفيذ أعمال الموشن جرافيك، وأظهرت قدرة على تحمل المسؤولية وتقديم مخرجات عالية الجودة، مع مبادرة مستمرة في تطوير الأعمال واقتراح حلول إبداعية.</p>
           </div>
 
           <!-- Competency areas -->
@@ -311,10 +287,10 @@
               </div>
             </div>
             <div class="cert-tags">
-              <span class="cert-tag" data-ar="الموشن جرافيك" data-en="Motion graphics">الموشن جرافيك</span>
-              <span class="cert-tag" data-ar="الإبداع البصري" data-en="Visual creativity">الإبداع البصري</span>
-              <span class="cert-tag" data-ar="جودة التنفيذ" data-en="Execution quality">جودة التنفيذ</span>
-              <span class="cert-tag" data-ar="الالتزام المهني" data-en="Professional commitment">الالتزام المهني</span>
+              <span class="cert-tag" data-ar="[COMPETENCY 1]" data-en="[COMPETENCY 1]">[COMPETENCY 1]</span>
+              <span class="cert-tag" data-ar="[COMPETENCY 2]" data-en="[COMPETENCY 2]">[COMPETENCY 2]</span>
+              <span class="cert-tag" data-ar="[COMPETENCY 3]" data-en="[COMPETENCY 3]">[COMPETENCY 3]</span>
+              <span class="cert-tag" data-ar="[COMPETENCY 4]" data-en="[COMPETENCY 4]">[COMPETENCY 4]</span>
             </div>
           </div>
 
@@ -334,11 +310,11 @@
               </div>
               <div class="issuer-field">
                 <span class="if-label" data-ar="الجهة المعتمدة" data-en="Approving authority">الجهة المعتمدة</span>
-                <span class="if-value" data-ar="[الجهة المعتمدة]" data-en="[Approving authority]">[الجهة المعتمدة]</span>
+                <span class="if-value" data-ar="[APPROVING AUTHORITY]" data-en="[APPROVING AUTHORITY]">[APPROVING AUTHORITY]</span>
               </div>
               <div class="issuer-field">
                 <span class="if-label" data-ar="تاريخ اعتماد الشهادة" data-en="Certificate approval date">تاريخ اعتماد الشهادة</span>
-                <span class="if-value" data-ar="[تاريخ الاعتماد]" data-en="[Approval date]">[تاريخ الاعتماد]</span>
+                <span class="if-value" data-ar="[APPROVAL DATE]" data-en="[APPROVAL DATE]">[APPROVAL DATE]</span>
               </div>
               <div class="issuer-field">
                 <span class="if-label" data-ar="البريد الرسمي للتحقق" data-en="Official verification email">البريد الرسمي للتحقق</span>
@@ -347,210 +323,10 @@
             </div>
           </div>
 
-          <!-- Superseded notice (hidden by default, shown for superseded state) -->
-          <div class="cert-superseded-notice" id="supersededNotice" hidden>
-            <i class="fa-solid fa-circle-info" aria-hidden="true"></i>
-            <p><span data-ar="هذه النسخة لم تعد النسخة المعتمدة الحالية." data-en="This version is no longer the current approved version.">هذه النسخة لم تعد النسخة المعتمدة الحالية.</span> <a href="#" data-ar="عرض النسخة الحالية" data-en="View current version">عرض النسخة الحالية</a></p>
-          </div>
-
-          <!-- Revoked notice (hidden by default, shown for revoked state) -->
-          <div class="cert-revoked-notice" id="revokedNotice" hidden>
-            <i class="fa-solid fa-circle-xmark" aria-hidden="true"></i>
-            <p data-ar="هذه الشهادة لم تعد صالحة وفق سجل الشركة. لا يجوز استخدامها أو الاعتماد عليها كوثيقة سارية." data-en="This certificate is no longer valid according to the company's records. It may not be used or relied upon as a valid document.">هذه الشهادة لم تعد صالحة وفق سجل الشركة. لا يجوز استخدامها أو الاعتماد عليها كوثيقة سارية.</p>
-          </div>
-
         </article>
       </div>
     </section>
 
-
-
-
-
-
-
-
-    <!-- ============ ملغاه ============ -->
-    <!-- ============ CERTIFICATE VERIFICATION ============ -->
-    <section class="cert-section" aria-labelledby="cert-section-title">
-      <div class="container">
-
-        <!-- Demo template banner -->
-        <div class="demo-banner" role="note">
-          <i class="fa-solid fa-circle-info" aria-hidden="true"></i>
-          <span data-ar="هذا قالب توضيحي لصفحة التحقق. البيانات المعروضة أدناه هي بيانات نموذجية لأغراض العرض فقط، وليست شهادة حقيقية صادرة عن سجل الشركة." data-en="This is an illustrative verification page template. The data shown below is sample data for display purposes only, and is not a real certificate issued from the company's records.">هذا قالب توضيحي لصفحة التحقق. البيانات المعروضة أدناه هي بيانات نموذجية لأغراض العرض فقط، وليست شهادة حقيقية صادرة عن سجل الشركة.</span>
-        </div>
-
-        <!-- State switcher (demo only — to showcase the 3 states) -->
-        <div class="state-switcher" role="group" aria-label="Demo state switcher">
-          <span class="ss-label" data-ar="عرض الحالة (تجريبي):" data-en="View state (demo):">عرض الحالة (تجريبي):</span>
-          <div class="ss-buttons">
-            <button class="ss-btn active" data-state="valid" type="button">
-              <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
-              <span data-ar="سارية" data-en="Valid">سارية</span>
-            </button>
-            <button class="ss-btn" data-state="revoked" type="button">
-              <i class="fa-solid fa-circle-xmark" aria-hidden="true"></i>
-              <span data-ar="ملغاة" data-en="Revoked">ملغاة</span>
-            </button>
-            <button class="ss-btn" data-state="superseded" type="button">
-              <i class="fa-solid fa-arrows-rotate" aria-hidden="true"></i>
-              <span data-ar="مستبدلة" data-en="Superseded">مستبدلة</span>
-            </button>
-          </div>
-        </div>
-
-        <!-- Certificate card -->
-        <article class="cert-card" id="certCard" data-state="valid">
-
-          <!-- Card header -->
-          <div class="cert-card-head">
-            <img src="/mark-light.svg" alt="" class="cert-mark" width="52" height="46" />
-            <div class="cert-card-brand">
-              <p class="cert-brand-name">ASAD ROOT</p>
-              <p class="cert-brand-sub">OFFICIAL CERTIFICATE VERIFICATION</p>
-            </div>
-          </div>
-
-          <!-- Status badge -->
-          <div class="cert-status-wrap">
-            <div class="cert-status-badge" id="certStatusBadge">
-              <span class="csb-icon" aria-hidden="true"><i class="fa-solid fa-circle-check"></i></span>
-              <span class="csb-text">
-                <span class="csb-ar" data-ar="سارية" data-en="VALID">سارية</span>
-                <span class="csb-en">VALID</span>
-              </span>
-            </div>
-            <p class="cert-status-note" id="certStatusNote" data-ar="تم التحقق من بيانات الشهادة في سجل الشركة." data-en="Certificate data verified against the company's records.">تم التحقق من بيانات الشهادة في سجل الشركة.</p>
-          </div>
-
-          <!-- Certificate title -->
-          <div class="cert-title-block">
-            <h2 class="cert-title-ar" id="cert-section-title" data-ar="شهادة التميّز والتوصية المهنية" data-en="Professional Excellence & Recommendation">شهادة التميّز والتوصية المهنية</h2>
-            <p class="cert-title-en">PROFESSIONAL EXCELLENCE & RECOMMENDATION</p>
-          </div>
-
-          <!-- Certificate fields -->
-          <div class="cert-fields">
-            <div class="cert-field">
-              <span class="cf-label" data-ar="اسم صاحب الشهادة" data-en="Certificate holder name">اسم صاحب الشهادة</span>
-              <span class="cf-value" data-ar="آية عز" data-en="Aya Ezz">آية عز</span>
-            </div>
-            <div class="cert-field">
-              <span class="cf-label" data-ar="المسمى الوظيفي" data-en="Job title">المسمى الوظيفي</span>
-              <span class="cf-value">
-                <span data-ar="منفذة موشن جرافيك" data-en="Motion Graphics Designer">منفذة موشن جرافيك</span>
-              </span>
-            </div>
-            <div class="cert-field">
-              <span class="cf-label" data-ar="التخصص" data-en="Specialization">التخصص</span>
-              <span class="cf-value" data-ar="الموشن جرافيك والتصميم البصري" data-en="Motion Graphics & Visual Design">الموشن جرافيك والتصميم البصري</span>
-            </div>
-            <div class="cert-field">
-              <span class="cf-label" data-ar="اسم الشهادة" data-en="Certificate title">اسم الشهادة</span>
-              <span class="cf-value" data-ar="شهادة التميّز والتوصية المهنية" data-en="Professional Excellence & Recommendation">شهادة التميّز والتوصية المهنية</span>
-            </div>
-            <div class="cert-field">
-              <span class="cf-label" data-ar="المسمى الإنجليزي للشهادة" data-en="Certificate title in English">المسمى الإنجليزي للشهادة</span>
-              <span class="cf-value cf-value-en-text" dir="ltr">PROFESSIONAL EXCELLENCE &amp; RECOMMENDATION</span>
-            </div>
-            <div class="cert-field">
-              <span class="cf-label" data-ar="مستوى الشهادة" data-en="Certificate level">مستوى الشهادة</span>
-              <span class="cf-value"><span class="lvl-pill lvl-3-pill" data-ar="المستوى الثالث" data-en="Level 3">المستوى الثالث</span></span>
-            </div>
-            <div class="cert-field">
-              <span class="cf-label" data-ar="تاريخ الإصدار" data-en="Issue date">تاريخ الإصدار</span>
-              <span class="cf-value" data-ar="[تاريخ الإصدار]" data-en="[Issue date]">[تاريخ الإصدار]</span>
-            </div>
-            <div class="cert-field">
-              <span class="cf-label" data-ar="فترة التعاون مع الشركة" data-en="Collaboration period">فترة التعاون مع الشركة</span>
-              <span class="cf-value" data-ar="[تاريخ البداية] – [تاريخ النهاية]" data-en="[Start date] – [End date]">[تاريخ البداية] – [تاريخ النهاية]</span>
-            </div>
-            <div class="cert-field cert-field-ref">
-              <span class="cf-label" data-ar="الرقم المرجعي" data-en="Reference number">الرقم المرجعي</span>
-              <span class="cf-value">
-                <code class="cf-ref" dir="ltr" id="certRef">AR-PC-2026-0000</code>
-                <button class="copy-btn" id="copyRef" type="button" aria-label="Copy reference number">
-                  <i class="fa-solid fa-copy" aria-hidden="true"></i>
-                  <span data-ar="نسخ" data-en="Copy">نسخ</span>
-                </button>
-              </span>
-            </div>
-          </div>
-
-          <!-- Recommendation summary -->
-          <div class="cert-block">
-            <div class="cert-block-head">
-              <span class="cb-icon" aria-hidden="true"><i class="fa-solid fa-quote-right"></i></span>
-              <div>
-                <h3 data-ar="ملخص التوصية المهنية" data-en="Professional recommendation summary">ملخص التوصية المهنية</h3>
-                <p class="cb-subtitle">PROFESSIONAL RECOMMENDATION SUMMARY</p>
-              </div>
-            </div>
-            <p class="cert-block-text" data-ar="أثبتت صاحبة الشهادة مستوى استثنائيًا من الالتزام والاحترافية والإبداع في تنفيذ أعمال الموشن جرافيك، وأظهرت قدرة على تحمل المسؤولية وتقديم مخرجات عالية الجودة، مع مبادرة مستمرة في تطوير الأعمال واقتراح حلول إبداعية." data-en="The certificate holder demonstrated an exceptional level of commitment, professionalism, and creativity in executing motion graphics work, showing the ability to bear responsibility and deliver high-quality outputs, with continuous initiative in developing work and proposing creative solutions.">أثبتت صاحبة الشهادة مستوى استثنائيًا من الالتزام والاحترافية والإبداع في تنفيذ أعمال الموشن جرافيك، وأظهرت قدرة على تحمل المسؤولية وتقديم مخرجات عالية الجودة، مع مبادرة مستمرة في تطوير الأعمال واقتراح حلول إبداعية.</p>
-          </div>
-
-          <!-- Competency areas -->
-          <div class="cert-block">
-            <div class="cert-block-head">
-              <span class="cb-icon" aria-hidden="true"><i class="fa-solid fa-bullseye"></i></span>
-              <div>
-                <h3 data-ar="مجالات الكفاءة المثبتة" data-en="Proven competency areas">مجالات الكفاءة المثبتة</h3>
-                <p class="cb-subtitle">PROVEN COMPETENCY AREAS</p>
-              </div>
-            </div>
-            <div class="cert-tags">
-              <span class="cert-tag" data-ar="الموشن جرافيك" data-en="Motion graphics">الموشن جرافيك</span>
-              <span class="cert-tag" data-ar="الإبداع البصري" data-en="Visual creativity">الإبداع البصري</span>
-              <span class="cert-tag" data-ar="جودة التنفيذ" data-en="Execution quality">جودة التنفيذ</span>
-              <span class="cert-tag" data-ar="الالتزام المهني" data-en="Professional commitment">الالتزام المهني</span>
-            </div>
-          </div>
-
-          <!-- Issuing authority -->
-          <div class="cert-block cert-block-issuer">
-            <div class="cert-block-head">
-              <span class="cb-icon" aria-hidden="true"><i class="fa-solid fa-building"></i></span>
-              <div>
-                <h3 data-ar="بيانات جهة الإصدار والاعتماد" data-en="Issuing authority and approval data">بيانات جهة الإصدار والاعتماد</h3>
-              </div>
-            </div>
-            <div class="issuer-grid">
-              <div class="issuer-field">
-                <span class="if-label" data-ar="جهة الإصدار" data-en="Issuing authority">جهة الإصدار</span>
-                <span class="if-value" data-ar="شركة أسد روت" data-en="Asad Root">شركة أسد روت</span>
-                <span class="if-value-en">ASAD ROOT</span>
-              </div>
-              <div class="issuer-field">
-                <span class="if-label" data-ar="الجهة المعتمدة" data-en="Approving authority">الجهة المعتمدة</span>
-                <span class="if-value" data-ar="[الجهة المعتمدة]" data-en="[Approving authority]">[الجهة المعتمدة]</span>
-              </div>
-              <div class="issuer-field">
-                <span class="if-label" data-ar="تاريخ اعتماد الشهادة" data-en="Certificate approval date">تاريخ اعتماد الشهادة</span>
-                <span class="if-value" data-ar="[تاريخ الاعتماد]" data-en="[Approval date]">[تاريخ الاعتماد]</span>
-              </div>
-              <div class="issuer-field">
-                <span class="if-label" data-ar="البريد الرسمي للتحقق" data-en="Official verification email">البريد الرسمي للتحقق</span>
-                <a class="if-value if-value-link" href="mailto:inof@asadroot.com">inof@asadroot.com</a>
-              </div>
-            </div>
-          </div>
-
-          <!-- Superseded notice (hidden by default, shown for superseded state) -->
-          <div class="cert-superseded-notice" id="supersededNotice" hidden>
-            <i class="fa-solid fa-circle-info" aria-hidden="true"></i>
-            <p><span data-ar="هذه النسخة لم تعد النسخة المعتمدة الحالية." data-en="This version is no longer the current approved version.">هذه النسخة لم تعد النسخة المعتمدة الحالية.</span> <a href="#" data-ar="عرض النسخة الحالية" data-en="View current version">عرض النسخة الحالية</a></p>
-          </div>
-
-          <!-- Revoked notice (hidden by default, shown for revoked state) -->
-          <div class="cert-revoked-notice" id="revokedNotice" hidden>
-            <i class="fa-solid fa-circle-xmark" aria-hidden="true"></i>
-            <p data-ar="هذه الشهادة لم تعد صالحة وفق سجل الشركة. لا يجوز استخدامها أو الاعتماد عليها كوثيقة سارية." data-en="This certificate is no longer valid according to the company's records. It may not be used or relied upon as a valid document.">هذه الشهادة لم تعد صالحة وفق سجل الشركة. لا يجوز استخدامها أو الاعتماد عليها كوثيقة سارية.</p>
-          </div>
-
-        </article>
-      </div>
-    </section>
 
 
     <!-- ============ ORIGINAL CERTIFICATE COPY ============ -->
@@ -634,12 +410,11 @@
     <div class="container footer-inner">
       <div class="footer-brand">
         <img src="/logo-light.svg" alt="Asad Root" class="footer-logo" width="140" height="35" />
-        <p class="footer-framework">Professional Recognition &amp; Recommendation Framework</p>
+        <p class="footer-framework">Professional Recognition & Recommendation Framework</p>
         <p class="footer-note" data-ar="وثيقة تحقق إلكترونية صادرة عن شركة أسد روت." data-en="Electronic verification document issued by Asad Root.">وثيقة تحقق إلكترونية صادرة عن شركة أسد روت.</p>
       </div>
       <nav class="footer-links" aria-label="Footer navigation">
         <a href="https://asadroot.com"><i class="fa-solid fa-globe" aria-hidden="true"></i> <span data-ar="الموقع الرسمي" data-en="Official website">الموقع الرسمي</span></a>
-        <a href="/pc/pc.html"><i class="fa-solid fa-book" aria-hidden="true"></i> <span data-ar="دليل النظام" data-en="Framework guide">دليل النظام</span></a>
       </nav>
     </div>
     <div class="container footer-bottom">

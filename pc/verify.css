@@ -539,9 +539,9 @@ html[dir="rtl"] .back-link i { transform: scaleX(-1); }
   font-size: 0.8rem;
   font-weight: 700;
 }
-.lvl-1-pill { background: var(--charcoal-faint); color: var(--charcoal); }
-.lvl-2-pill { background: var(--green-soft); color: var(--green); }
-.lvl-3-pill { background: var(--green); color: var(--off-white); }
+.lvl-1-pill { background: var(--green); color: var(--off-white); }
+.lvl-2-pill { background: var(--off-white); color: var(--charcoal); border: #232120 1px solid;}
+.lvl-3-pill { background: var(--charcoal); color: var(--off-white); }
 
 /* Cert blocks (recommendation, competencies, issuer) */
 .cert-block {
